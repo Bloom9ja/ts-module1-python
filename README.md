@@ -9,13 +9,14 @@ It includes seven practice exercises and a final gradebook assignment covering P
 ### Practice Exercises
 
 | Program | Description |
-| indoor.py | Accepts text and prints it in lowercase. |
-| tip.py | Calculates a tip from a meal cost and percentage. |
-| bank.py | Determines a bank greeting response based on the user's greeting. |
-| coke.py | Simulates a vending machine that accepts specified coins. |
-| fuel.py | Converts a fuel fraction into a percentage. |
-| lines.py | Counts lines of code in a Python file, excluding comments and blank lines. |
-| scores.py | Reads student scores from a CSV file and calculates summary statistics. |
+|---|---|
+| `indoor.py` | Accepts text and prints it in lowercase. |
+| `tip.py` | Calculates a tip from a meal cost and percentage. |
+| `bank.py` | Determines a bank greeting response based on the user's greeting. |
+| `coke.py` | Simulates a vending machine that accepts specified coins. |
+| `fuel.py` | Converts a fuel fraction into a percentage. |
+| `lines.py` | Counts lines of code in a Python file, excluding comments and blank lines. |
+| `scores.py` | Reads student scores from a CSV file and calculates summary statistics. |
 
 ### Gradebook Assignment
 
